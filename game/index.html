@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STARFALL CARTOGRAPHER — a space exploration game</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #040614; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; }
+  #game-canvas {
+    width: 1280px; height: 800px; max-width: 100vw; max-height: 100vh;
+    background: #040614; display: block; image-rendering: auto;
+  }
+  .hint {
+    position: fixed; left: 12px; bottom: 8px; color: #5a6a8a;
+    font: 12px ui-monospace, Menlo, Consolas, monospace;
+  }
+</style>
+</head>
+<body>
+<canvas id="game-canvas" width="1280" height="800"></canvas>
+<div class="hint">STARFALL CARTOGRAPHER · WASD thrust · SPACE scan · CLICK nav · ENTER launch</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
